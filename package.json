@@ -1,0 +1,1 @@
+{"name":"unicep-demo","private":true,"version":"3.1.0","scripts":{"test":"node --test tests/model.test.cjs tests/academics.test.cjs tests/ui.test.cjs","preview":"node preview.mjs"},"devDependencies":{"esbuild":"0.25.12"}}

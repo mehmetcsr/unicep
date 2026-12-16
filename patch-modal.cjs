@@ -1,0 +1,1 @@
+const fs=require('node:fs');let s=fs.readFileSync('web/app.js','utf8');const before="document.body.style.overflow='hidden';setTimeout",after="$('#app').setAttribute('aria-hidden','true');document.body.style.overflow='hidden';setTimeout";if(!s.includes(before))throw Error('Modal patch absent');s=s.replace(before,after);fs.writeFileSync('web/app.js',s);

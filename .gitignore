@@ -1,0 +1,11 @@
+build/
+build-deps/
+.private/
+*.jks
+*.keystore
+*.apk
+*.tgz
+node_modules/
+package/
+font-package/
+
